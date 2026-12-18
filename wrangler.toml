@@ -1,0 +1,20 @@
+name = "tentopper-bot"
+main = "worker.js"
+compatibility_date = "2026-12-17"
+
+# The Mini App (public/) is served as static files; the Worker only runs for these paths.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/telegram", "/setup"]
+
+[vars]
+TIMEZONE = "UTC"                      # used for times shown in bot chat messages
+DEFAULT_LEAGUES = "39,140,135,78,61,2,3"
+AGENT_DAILY_LIMIT = "40"
+ANTHROPIC_MODEL = "claude-sonnet-5-5"
+
+# Optional but recommended (cache + daily agent limit):
+# [[kv_namespaces]]
+# binding = "CACHE"
+# id = "PASTE_YOUR_NAMESPACE_ID_HERE"
