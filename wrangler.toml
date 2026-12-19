@@ -15,6 +15,6 @@ AGENT_DAILY_LIMIT = "40"
 ANTHROPIC_MODEL = "claude-sonnet-5-5"
 
 # Optional but recommended (cache + daily agent limit):
-# [[kv_namespaces]]
-# binding = "CACHE"
-# id = "PASTE_YOUR_NAMESPACE_ID_HERE"
+[[kv_namespaces]]
+binding = "CACHE"
+id = "30237b0bc66d47a0b7e97f2b3ba80494"
